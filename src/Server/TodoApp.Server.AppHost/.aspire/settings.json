@@ -1,0 +1,7 @@
+{
+    "appHostPath": "../TodoApp.Server.AppHost.csproj",
+    "features": {
+        "deployCommandEnabled": "true",
+        "execCommandEnabled": "true"
+    }
+}

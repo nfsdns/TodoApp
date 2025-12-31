@@ -1,0 +1,15 @@
+{
+  "solution": {
+    "path": "TodoApp.slnx",
+    "projects": [
+      "src\\Client\\TodoApp.Client.Core\\TodoApp.Client.Core.csproj",
+      "src\\Client\\TodoApp.Client.Web\\TodoApp.Client.Web.csproj",
+      "src\\Server\\TodoApp.Server.AppHost\\TodoApp.Server.AppHost.csproj",
+      "src\\Server\\TodoApp.Server.Api\\TodoApp.Server.Api.csproj",
+      "src\\Server\\TodoApp.Server.Shared\\TodoApp.Server.Shared.csproj",
+      "src\\Server\\TodoApp.Server.Web\\TodoApp.Server.Web.csproj",
+      "src\\Shared\\TodoApp.Shared.csproj",
+      "src\\Tests\\TodoApp.Tests.csproj"
+    ]
+  }
+}

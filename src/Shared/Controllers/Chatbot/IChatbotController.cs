@@ -1,0 +1,14 @@
+﻿using TodoApp.Shared.Dtos.Chatbot;
+
+namespace TodoApp.Shared.Controllers.Chatbot;
+
+[AuthorizedApi]
+[Route("api/[controller]/[action]/")]
+public interface IChatbotController : IAppController
+{
+    [HttpGet]
+    Task<List<SystemPromptDto>> GetSystemPrompts(CancellationToken cancellationToken) => default!;
+
+    [HttpPost]
+    Task<SystemPromptDto> UpdateSystemPrompt(SystemPromptDto dto, CancellationToken cancellationToken);
+}

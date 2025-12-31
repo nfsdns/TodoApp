@@ -1,0 +1,131 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11201.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TodoApp.Server.AppHost", "src\Server\TodoApp.Server.AppHost\TodoApp.Server.AppHost.csproj", "{C1CACA9D-8E95-5A02-3E37-37CE607581A3}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TodoApp.Server.Web", "src\Server\TodoApp.Server.Web\TodoApp.Server.Web.csproj", "{8CC3E410-B716-4F4D-89C7-3392CA624439}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TodoApp.Server.Shared", "src\Server\TodoApp.Server.Shared\TodoApp.Server.Shared.csproj", "{AA97E5DE-1021-2739-ED90-9EDEEAEB5CA2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".SolutionItems", ".SolutionItems", "{5CF43F76-BB71-4B5B-B4DF-1C753E042A8F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Client", "Client", "{248D8229-BABD-4F0A-A9C6-0417B464507B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TodoApp.Shared", "src\Shared\TodoApp.Shared.csproj", "{26430D8C-32CB-4142-AC1A-33486A58DA01}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TodoApp.Client.Core", "src\Client\TodoApp.Client.Core\TodoApp.Client.Core.csproj", "{FC60C68D-8E8D-494B-8D60-0C8D83A472E7}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TodoApp.Client.Web", "src\Client\TodoApp.Client.Web\TodoApp.Client.Web.csproj", "{13D6A40B-8B8B-41F0-AB62-3F5F1CB58A1B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TodoApp.Client.Maui", "src\Client\TodoApp.Client.Maui\TodoApp.Client.Maui.csproj", "{22816913-64D5-4AE8-9B34-6F188B71FAD1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".github", ".github", "{3E577755-186F-4E63-8153-B8DE890015C9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "prompts", "prompts", "{4A5D6E7F-8B9C-1A2B-3C4D-5E6F7A8B9C0D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TodoApp.Client.Windows", "src\Client\TodoApp.Client.Windows\TodoApp.Client.Windows.csproj", "{E3CB3C34-F5DE-4A96-B552-7D52BCAD1E1F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TodoApp.Server.Api", "src\Server\TodoApp.Server.Api\TodoApp.Server.Api.csproj", "{3D93B170-BDCD-4890-92B3-F5ABE48F3D3A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Server", "Server", "{723683EA-193C-45FD-A64D-7830A2867E4F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shared", "Shared", "{EAB56593-7B10-4CC4-A3B8-E62ACDD1E6DD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{B38FF18E-11BC-4AF6-8FA3-648B3952DCAF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TodoApp.Tests", "src\Tests\TodoApp.Tests.csproj", "{47F82CD8-D6DA-4F03-9DD6-F67AF3621C93}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".docs", ".docs", "{8A72BF22-F6D3-C5D9-4099-AB471879EBC8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		DebugBlazorServer|Any CPU = DebugBlazorServer|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C1CACA9D-8E95-5A02-3E37-37CE607581A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1CACA9D-8E95-5A02-3E37-37CE607581A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1CACA9D-8E95-5A02-3E37-37CE607581A3}.DebugBlazorServer|Any CPU.ActiveCfg = DebugBlazorServer|Any CPU
+		{C1CACA9D-8E95-5A02-3E37-37CE607581A3}.DebugBlazorServer|Any CPU.Build.0 = DebugBlazorServer|Any CPU
+		{C1CACA9D-8E95-5A02-3E37-37CE607581A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1CACA9D-8E95-5A02-3E37-37CE607581A3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8CC3E410-B716-4F4D-89C7-3392CA624439}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CC3E410-B716-4F4D-89C7-3392CA624439}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CC3E410-B716-4F4D-89C7-3392CA624439}.DebugBlazorServer|Any CPU.ActiveCfg = DebugBlazorServer|Any CPU
+		{8CC3E410-B716-4F4D-89C7-3392CA624439}.DebugBlazorServer|Any CPU.Build.0 = DebugBlazorServer|Any CPU
+		{8CC3E410-B716-4F4D-89C7-3392CA624439}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CC3E410-B716-4F4D-89C7-3392CA624439}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA97E5DE-1021-2739-ED90-9EDEEAEB5CA2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA97E5DE-1021-2739-ED90-9EDEEAEB5CA2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA97E5DE-1021-2739-ED90-9EDEEAEB5CA2}.DebugBlazorServer|Any CPU.ActiveCfg = DebugBlazorServer|Any CPU
+		{AA97E5DE-1021-2739-ED90-9EDEEAEB5CA2}.DebugBlazorServer|Any CPU.Build.0 = DebugBlazorServer|Any CPU
+		{AA97E5DE-1021-2739-ED90-9EDEEAEB5CA2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA97E5DE-1021-2739-ED90-9EDEEAEB5CA2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{26430D8C-32CB-4142-AC1A-33486A58DA01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26430D8C-32CB-4142-AC1A-33486A58DA01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26430D8C-32CB-4142-AC1A-33486A58DA01}.DebugBlazorServer|Any CPU.ActiveCfg = DebugBlazorServer|Any CPU
+		{26430D8C-32CB-4142-AC1A-33486A58DA01}.DebugBlazorServer|Any CPU.Build.0 = DebugBlazorServer|Any CPU
+		{26430D8C-32CB-4142-AC1A-33486A58DA01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26430D8C-32CB-4142-AC1A-33486A58DA01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FC60C68D-8E8D-494B-8D60-0C8D83A472E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC60C68D-8E8D-494B-8D60-0C8D83A472E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC60C68D-8E8D-494B-8D60-0C8D83A472E7}.DebugBlazorServer|Any CPU.ActiveCfg = DebugBlazorServer|Any CPU
+		{FC60C68D-8E8D-494B-8D60-0C8D83A472E7}.DebugBlazorServer|Any CPU.Build.0 = DebugBlazorServer|Any CPU
+		{FC60C68D-8E8D-494B-8D60-0C8D83A472E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC60C68D-8E8D-494B-8D60-0C8D83A472E7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13D6A40B-8B8B-41F0-AB62-3F5F1CB58A1B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13D6A40B-8B8B-41F0-AB62-3F5F1CB58A1B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13D6A40B-8B8B-41F0-AB62-3F5F1CB58A1B}.DebugBlazorServer|Any CPU.ActiveCfg = DebugBlazorServer|Any CPU
+		{13D6A40B-8B8B-41F0-AB62-3F5F1CB58A1B}.DebugBlazorServer|Any CPU.Build.0 = DebugBlazorServer|Any CPU
+		{13D6A40B-8B8B-41F0-AB62-3F5F1CB58A1B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13D6A40B-8B8B-41F0-AB62-3F5F1CB58A1B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{22816913-64D5-4AE8-9B34-6F188B71FAD1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{22816913-64D5-4AE8-9B34-6F188B71FAD1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{22816913-64D5-4AE8-9B34-6F188B71FAD1}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{22816913-64D5-4AE8-9B34-6F188B71FAD1}.DebugBlazorServer|Any CPU.ActiveCfg = DebugBlazorServer|Any CPU
+		{22816913-64D5-4AE8-9B34-6F188B71FAD1}.DebugBlazorServer|Any CPU.Build.0 = DebugBlazorServer|Any CPU
+		{22816913-64D5-4AE8-9B34-6F188B71FAD1}.DebugBlazorServer|Any CPU.Deploy.0 = DebugBlazorServer|Any CPU
+		{22816913-64D5-4AE8-9B34-6F188B71FAD1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{22816913-64D5-4AE8-9B34-6F188B71FAD1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{22816913-64D5-4AE8-9B34-6F188B71FAD1}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{E3CB3C34-F5DE-4A96-B552-7D52BCAD1E1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E3CB3C34-F5DE-4A96-B552-7D52BCAD1E1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E3CB3C34-F5DE-4A96-B552-7D52BCAD1E1F}.DebugBlazorServer|Any CPU.ActiveCfg = DebugBlazorServer|Any CPU
+		{E3CB3C34-F5DE-4A96-B552-7D52BCAD1E1F}.DebugBlazorServer|Any CPU.Build.0 = DebugBlazorServer|Any CPU
+		{E3CB3C34-F5DE-4A96-B552-7D52BCAD1E1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E3CB3C34-F5DE-4A96-B552-7D52BCAD1E1F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D93B170-BDCD-4890-92B3-F5ABE48F3D3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D93B170-BDCD-4890-92B3-F5ABE48F3D3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D93B170-BDCD-4890-92B3-F5ABE48F3D3A}.DebugBlazorServer|Any CPU.ActiveCfg = DebugBlazorServer|Any CPU
+		{3D93B170-BDCD-4890-92B3-F5ABE48F3D3A}.DebugBlazorServer|Any CPU.Build.0 = DebugBlazorServer|Any CPU
+		{3D93B170-BDCD-4890-92B3-F5ABE48F3D3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D93B170-BDCD-4890-92B3-F5ABE48F3D3A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{47F82CD8-D6DA-4F03-9DD6-F67AF3621C93}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47F82CD8-D6DA-4F03-9DD6-F67AF3621C93}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47F82CD8-D6DA-4F03-9DD6-F67AF3621C93}.DebugBlazorServer|Any CPU.ActiveCfg = DebugBlazorServer|Any CPU
+		{47F82CD8-D6DA-4F03-9DD6-F67AF3621C93}.DebugBlazorServer|Any CPU.Build.0 = DebugBlazorServer|Any CPU
+		{47F82CD8-D6DA-4F03-9DD6-F67AF3621C93}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47F82CD8-D6DA-4F03-9DD6-F67AF3621C93}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C1CACA9D-8E95-5A02-3E37-37CE607581A3} = {723683EA-193C-45FD-A64D-7830A2867E4F}
+		{8CC3E410-B716-4F4D-89C7-3392CA624439} = {723683EA-193C-45FD-A64D-7830A2867E4F}
+		{AA97E5DE-1021-2739-ED90-9EDEEAEB5CA2} = {723683EA-193C-45FD-A64D-7830A2867E4F}
+		{26430D8C-32CB-4142-AC1A-33486A58DA01} = {EAB56593-7B10-4CC4-A3B8-E62ACDD1E6DD}
+		{FC60C68D-8E8D-494B-8D60-0C8D83A472E7} = {248D8229-BABD-4F0A-A9C6-0417B464507B}
+		{13D6A40B-8B8B-41F0-AB62-3F5F1CB58A1B} = {248D8229-BABD-4F0A-A9C6-0417B464507B}
+		{22816913-64D5-4AE8-9B34-6F188B71FAD1} = {248D8229-BABD-4F0A-A9C6-0417B464507B}
+		{E3CB3C34-F5DE-4A96-B552-7D52BCAD1E1F} = {248D8229-BABD-4F0A-A9C6-0417B464507B}
+		{3D93B170-BDCD-4890-92B3-F5ABE48F3D3A} = {723683EA-193C-45FD-A64D-7830A2867E4F}
+		{47F82CD8-D6DA-4F03-9DD6-F67AF3621C93} = {B38FF18E-11BC-4AF6-8FA3-648B3952DCAF}
+		{8A72BF22-F6D3-C5D9-4099-AB471879EBC8} = {5CF43F76-BB71-4B5B-B4DF-1C753E042A8F}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7A2C54DD-3D55-4507-9FFC-75345EBC9F82}
+	EndGlobalSection
+EndGlobal

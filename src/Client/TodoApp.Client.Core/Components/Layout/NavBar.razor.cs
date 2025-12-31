@@ -1,0 +1,5 @@
+namespace TodoApp.Client.Core.Components.Layout;
+
+public partial class NavBar
+{
+}
