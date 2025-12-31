@@ -1,14 +1,15 @@
-﻿using TodoApp.Server.Api.Models.Todo;
+﻿using TodoApp.Server.Api.Models.PushNotification;
+using TodoApp.Server.Api.Models.Todo;
 
 namespace TodoApp.Server.Api.Data.Configurations.Flight;
 
-public class FlightConfiguration : IEntityTypeConfiguration<Flight>
+public class FlightConfiguration : IEntityTypeConfiguration<Models.Flight.Flight>
 {
-    public void Configure(EntityTypeBuilder<TodoItem> builder)
+    public void Configure(EntityTypeBuilder<Models.Flight.Flight> builder)
     {
-        builder.HasOne(t => t.User)
-            .WithMany(u => u.TodoItems)
-            .HasForeignKey(t => t.UserId)
-            .OnDelete(DeleteBehavior.Cascade);
+        builder
+           .HasIndex(b => b.FlightNumber)
+           .HasFilter($"[{nameof(Models.Flight.Flight.FlightNumber)}] IS NOT NULL")
+           .IsUnique();
     }
 }
