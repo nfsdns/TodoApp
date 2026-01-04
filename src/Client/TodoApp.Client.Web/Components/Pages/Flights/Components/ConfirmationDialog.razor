@@ -9,10 +9,11 @@
         @Message
     </BitTextField>
 
-        <BitButton Text="@Localizer[nameof(AppStrings.Yes)]"
-                   ButtonStyle="BitButtonStyle.Danger"
+        <BitButton 
+            Title="@Localizer[nameof(AppStrings.Yes)]"
+                   Style="BitButtonStyle.Danger"
                    OnClick="Confirm" />
-        <BitButton Text="@Localizer[nameof(AppStrings.Cancel)]"
+        <BitButton Title="@Localizer[nameof(AppStrings.Cancel)]"
                    OnClick="Close" />
 </BitDialog>
 

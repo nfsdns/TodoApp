@@ -13,9 +13,10 @@
              PageTitle="@Localizer[nameof(AppStrings.Fligths)]" />
 
 <BitButton Title="@Localizer[nameof(AppStrings.Add)]"
-           ButtonStyle="BitButtonStyle.LoadingLabel"
            Style="margin-bottom: 12px"
-           OnClick="OpenCreateDialog" />
+           OnClick="OpenCreateDialog">
+    @Localizer[nameof(AppStrings.Add)]
+</BitButton>
 
 <BitBasicList Items="flights"
               Style="border: 1px #a19f9d solid; border-radius: 4px;">
@@ -33,15 +34,19 @@
             <div>@Localizer[nameof(AppStrings.Departure)]: @flight.DepartureTime</div>
             <div>@Localizer[nameof(AppStrings.Arrival)]: @flight.ArrivalTime</div>
 
-            <BitButton Text="@Localizer[nameof(AppStrings.Edit)]"
+            <BitButton Title="@Localizer[nameof(AppStrings.Edit)]"
                        Style="margin-top: 8px"
-                       ButtonStyle="BitButtonStyle.Standard"
-                       OnClick="() => OpenEditDialog(flight)" />
+                       OnClick="() => OpenEditDialog(flight)">
+                @Localizer[nameof(AppStrings.Edit)]
+            </BitButton>
 
-            <BitButton Text="@Localizer[nameof(AppStrings.Delete)]"
-                       ButtonStyle="BitButtonStyle.Danger"
+
+
+            <BitButton Title="@Localizer[nameof(AppStrings.Delete)]"
                        Style="margin-left: 8px"
-                       OnClick="() => OpenDeleteDialog(flight)" />
+                       OnClick="() => OpenDeleteDialog(flight)">
+                @Localizer[nameof(AppStrings.Delete)]
+            </BitButton>
         </div>
     </RowTemplate>
 

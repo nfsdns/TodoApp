@@ -25,12 +25,16 @@
                        Label="@Localizer[nameof(AppStrings.Arrival)]" />
     </BitStack>
 
-    <BitButton Text="@Localizer[nameof(AppStrings.Save)]"
+    <BitButton Title="@Localizer[nameof(AppStrings.Save)]"
                ButtonStyle="BitButtonStyle.Large"
-               OnClick="Save" />
+               OnClick="Save">
+        @Localizer[nameof(AppStrings.Save)]
+    </BitButton>
 
-    <BitButton Text="@Localizer[nameof(AppStrings.Cancel)]"
-               OnClick="Close" />
+    <BitButton Title="@Localizer[nameof(AppStrings.Cancel)]"
+               OnClick="Close">
+        @Localizer[nameof(AppStrings.Cancel)]
+    </BitButton>
 
 </BitDialog>
 
@@ -56,4 +60,3 @@
         await IsOpenChanged.InvokeAsync(false);
     }
 }
-    
