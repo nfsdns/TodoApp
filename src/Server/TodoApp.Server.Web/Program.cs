@@ -1,6 +1,7 @@
 ﻿using TodoApp.Server.Api.Data;
 using TodoApp.Server.Web.Services;
 using TodoApp.Client.Core.Services.Contracts;
+using TodoApp.Client.Web.Services;
 
 namespace TodoApp.Server.Web;
 
@@ -23,6 +24,7 @@ public static partial class Program
         builder.WebHost.UseSentry(configureOptions: options => builder.Configuration.GetRequiredSection("Logging:Sentry").Bind(options));
 
         builder.AddServerWebProjectServices();
+        builder.Services.AddScoped<FlightLocalStorageService>();
 
         var app = builder.Build();
 

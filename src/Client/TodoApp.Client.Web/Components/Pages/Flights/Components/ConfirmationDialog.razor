@@ -1,0 +1,38 @@
+@inherits AppPageBase
+
+
+<BitDialog @bind-IsOpen="IsOpen"
+           Title="@Title"
+           Width="400px">
+
+    <BitTextField>
+        @Message
+    </BitTextField>
+
+        <BitButton Text="@Localizer[nameof(AppStrings.Yes)]"
+                   ButtonStyle="BitButtonStyle.Danger"
+                   OnClick="Confirm" />
+        <BitButton Text="@Localizer[nameof(AppStrings.Cancel)]"
+                   OnClick="Close" />
+</BitDialog>
+
+@code {
+    [Parameter] public bool IsOpen { get; set; }
+    [Parameter] public EventCallback<bool> IsOpenChanged { get; set; }
+
+    [Parameter] public string Title { get; set; } = "Confirm";
+    [Parameter] public string Message { get; set; } = "Are you sure?";
+
+    [Parameter] public EventCallback OnConfirmed { get; set; }
+
+    private async Task Confirm()
+    {
+        await OnConfirmed.InvokeAsync();
+        await Close();
+    }
+
+    private async Task Close()
+    {
+        await IsOpenChanged.InvokeAsync(false);
+    }
+}

@@ -1204,4 +1204,7 @@
   <data name="SelectArrival" xml:space="preserve">
     <value>انتخاب زمان رسیدن</value>
   </data>
+  <data name="ConfirmDeleteFlight" xml:space="preserve">
+    <value>آیا حذف این پرواز را تایید میکنید؟</value>
+  </data>
 </root>

@@ -80,8 +80,4 @@
         <None Include="tsconfig.json" />
     </ItemGroup>
 
-    <ItemGroup>
-      <Folder Include="Components\Pages\Flights\Components\" />
-    </ItemGroup>
-
 </Project>

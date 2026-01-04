@@ -1,7 +1,8 @@
-﻿using Microsoft.AspNetCore.Components;
+﻿using Bit.Butil;
+using Microsoft.AspNetCore.Components;
 using Microsoft.AspNetCore.Components.Web;
 using Microsoft.AspNetCore.Components.WebAssembly.Hosting;
-using Bit.Butil;
+using TodoApp.Client.Web.Services;
 
 namespace TodoApp.Client.Web;
 
@@ -24,6 +25,8 @@ public static partial class Program
         }
 
         builder.ConfigureServices();
+        builder.Services.AddScoped<FlightLocalStorageService>();
+
 
         var host = builder.Build();
 
