@@ -1,0 +1,99 @@
+@using TodoApp.Shared.Dtos.Flight
+@inherits AppComponentBase
+
+
+@* <BitDialog @bind-IsOpen="IsOpen"
+           Title="@DialogTitle"
+           Width="500px">
+
+    <BitStack Gap="1rem">
+
+        <BitTextField Label="@Localizer[nameof(AppStrings.FlightNumber)]"
+                      @bind-Value="Model.FlightNumber" />
+
+        <BitTextField Label="@Localizer[nameof(AppStrings.Origin)]"
+                      @bind-Value="Model.Origin" />
+
+        <BitTextField Label="@Localizer[nameof(AppStrings.Destination)]"
+                      @bind-Value="Model.Destination" />
+
+        <BitDatePicker Responsive
+                       @bind-Value="Model.DepartureTime"
+                       Class="flight-dtp"
+                       Label="@Localizer[nameof(AppStrings.Departure)]"
+                       GoToTodayTitle="@Localizer[nameof(AppStrings.GoToToday)]"
+                       Placeholder="@Localizer[nameof(AppStrings.SelectDeparture)]" />
+
+        <BitDatePicker Responsive
+                       @bind-Value="Model.ArrivalTime"
+                       Class="flight-dtp"
+                       Label="@Localizer[nameof(AppStrings.Arrival)]"
+                       GoToTodayTitle="@Localizer[nameof(AppStrings.GoToToday)]"
+                       Placeholder="@Localizer[nameof(AppStrings.SelectArrival)]" />
+
+    </BitStack>
+
+    <DialogFooter>
+        <BitButton Text="@Localizer[nameof(AppStrings.Save)]"
+                   OnClick="Save"
+                   ButtonStyle="BitButtonStyle.Primary" />
+
+        <BitButton Text="@Localizer[nameof(AppStrings.Cancel)]"
+                   OnClick="Close" />
+    </DialogFooter>
+</BitDialog> *@
+
+<BitDialog @bind-IsOpen="IsOpen"
+           Title="@DialogTitle"
+           Width="500px">
+
+    <BitStack Gap="1rem">
+        <BitTextField Label="@Localizer[nameof(AppStrings.FlightNumber)]"
+                      @bind-Value="Model.FlightNumber" />
+
+        <BitTextField Label="@Localizer[nameof(AppStrings.Origin)]"
+                      @bind-Value="Model.Origin" />
+
+        <BitTextField Label="@Localizer[nameof(AppStrings.Destination)]"
+                      @bind-Value="Model.Destination" />
+
+        <BitDatePicker Responsive
+                       @bind-Value="Model.DepartureTime"
+                       Label="@Localizer[nameof(AppStrings.Departure)]" />
+
+        <BitDatePicker Responsive
+                       @bind-Value="Model.ArrivalTime"
+                       Label="@Localizer[nameof(AppStrings.Arrival)]" />
+    </BitStack>
+
+   <BitButton Text="@Localizer[nameof(AppStrings.Save)]"
+              ButtonStyle="BitButtonStyle.Primary"
+              OnClick="Save" />
+
+   <BitButton Text="@Localizer[nameof(AppStrings.Cancel)]"
+              OnClick="Close" />
+
+</BitDialog>
+
+@code {
+    [Parameter] public bool IsOpen { get; set; }
+    [Parameter] public EventCallback<bool> IsOpenChanged { get; set; }
+
+    [Parameter] public FlightDto Model { get; set; } = new();
+    [Parameter] public EventCallback<FlightDto> OnSubmit { get; set; }
+
+    string DialogTitle => Model.FlightId == Guid.Empty
+        ? Localizer[nameof(AppStrings.Add)]
+        : Localizer[nameof(AppStrings.Edit)];
+
+    async Task Save()
+    {
+        await OnSubmit.InvokeAsync(Model);
+        await Close();
+    }
+
+    async Task Close()
+    {
+        await IsOpenChanged.InvokeAsync(false);
+    }
+}

@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- +:cnd:noEmit -->
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,7 +117,6 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <!-- .NET Validation messages -->
   <data name="CompareAttribute_ValidationError" xml:space="preserve">
     <value>'{0}' और '{1}' मेल नहीं खाते।</value>
   </data>
@@ -140,7 +138,6 @@
   <data name="PhoneAttribute_ValidationError" xml:space="preserve">
     <value>{0} फ़ील्ड एक वैध फ़ोन नंबर नहीं है।</value>
   </data>
-  <!-- Exceptions -->
   <data name="BadRequestException" xml:space="preserve">
     <value>अमान्य अनुरोध</value>
   </data>
@@ -177,7 +174,6 @@
   <data name="ServerConnectionException" xml:space="preserve">
     <value>सर्वर से कनेक्ट करने में असमर्थ।</value>
   </data>
-  <!-- TodoApp strings -->
   <data name="Active" xml:space="preserve">
     <value>सक्रिय</value>
   </data>

@@ -1,4 +1,6 @@
-﻿namespace TodoApp.Shared.Dtos.Flight;
+﻿using System;
+
+namespace TodoApp.Shared.Dtos.Flight;
 
 [DtoResourceType(typeof(AppStrings))]
 public class FlightDto : BaseDtoTableData
@@ -9,6 +11,6 @@ public class FlightDto : BaseDtoTableData
     public Guid FlightId { get; set; }
     public string Origin { get; set; } = default!;
     public string Destination { get; set; } = default!;
-    public DateTimeOffset DepartureTime { get; set; }
-    public DateTimeOffset ArrivalTime { get; set; }
+    public DateTimeOffset? DepartureTime { get; set; }
+    public DateTimeOffset? ArrivalTime { get; set; }
 }

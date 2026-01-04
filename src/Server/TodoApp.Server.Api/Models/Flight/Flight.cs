@@ -11,6 +11,6 @@ public class Flight : BaseEntityTableData
     public string FlightNumber { get; set; } = default!;
     public string Origin { get; set; } = default!;
     public string Destination { get; set; } = default!;
-    public DateTimeOffset DepartureTime { get; set; }
-    public DateTimeOffset  ArrivalTime { get; set; }
+    public DateTimeOffset? DepartureTime { get; set; }
+    public DateTimeOffset? ArrivalTime { get; set; }
 }

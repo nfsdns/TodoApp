@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- +:cnd:noEmit -->
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,7 +117,6 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <!-- .NET Validation messages -->
   <data name="CompareAttribute_ValidationError" xml:space="preserve">
     <value>« {0} » et « {1} » ne correspondent pas.</value>
   </data>
@@ -140,7 +138,6 @@
   <data name="PhoneAttribute_ValidationError" xml:space="preserve">
     <value>Le champ {0} n’est pas un numéro de téléphone valide.</value>
   </data>
-  <!-- Exceptions -->
   <data name="BadRequestException" xml:space="preserve">
     <value>Requête non valide</value>
   </data>
@@ -177,7 +174,6 @@
   <data name="ServerConnectionException" xml:space="preserve">
     <value>Impossible de se connecter au serveur.</value>
   </data>
-  <!-- TodoApp strings -->
   <data name="Active" xml:space="preserve">
     <value>Actif</value>
   </data>
@@ -1180,5 +1176,9 @@ Après avoir atteint {0}, les connexions supplémentaires auront des fonctions r
   </data>
   <data name="ImageNotCarError" xml:space="preserve">
     <value>L'image fournie ne contient pas de voiture.</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="Fligths" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
   </data>
 </root>
