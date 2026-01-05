@@ -1,10 +1,13 @@
-@page "/flights"
+@* @page "/flights" *@
+@attribute [Route(PageUrls.Flights)]
 
 @using TodoApp.Client.Web.Components.Pages.Flights.Components
 @using TodoApp.Client.Web.Services
 @using TodoApp.Shared.Dtos.Flight
 
 @inject FlightLocalStorageService FlightStorage
+@inject NavigationManager Navigation
+
 
 
 @inherits AppPageBase
@@ -12,9 +15,15 @@
 <AppPageData Title="@Localizer[nameof(AppStrings.Fligths)]"
              PageTitle="@Localizer[nameof(AppStrings.Fligths)]" />
 
-<BitButton Title="@Localizer[nameof(AppStrings.Add)]"
+@* <BitButton Title="@Localizer[nameof(AppStrings.Add)]"
            Style="margin-bottom: 12px"
            OnClick="OpenCreateDialog">
+    @Localizer[nameof(AppStrings.Add)]
+</BitButton>                           /////////////////////////////////////////   it is for modal form *@
+
+<BitButton Title="@Localizer[nameof(AppStrings.Add)]"
+           ButtonStyle="BitButtonStyle.Primary"
+           OnClick="NavigateToCreate">
     @Localizer[nameof(AppStrings.Add)]
 </BitButton>
 
@@ -34,19 +43,32 @@
             <div>@Localizer[nameof(AppStrings.Departure)]: @flight.DepartureTime</div>
             <div>@Localizer[nameof(AppStrings.Arrival)]: @flight.ArrivalTime</div>
 
-            <BitButton Title="@Localizer[nameof(AppStrings.Edit)]"
+           @*  <BitButton Title="@Localizer[nameof(AppStrings.Edit)]"
                        Style="margin-top: 8px"
                        OnClick="() => OpenEditDialog(flight)">
+                @Localizer[nameof(AppStrings.Edit)]
+            </BitButton>                            /////////////////////////////////////////   it is for modal form *@
+
+            <BitButton Title="@Localizer[nameof(AppStrings.Edit)]"
+                       Style="margin-top: 8px"
+                       OnClick="() => NavigateToEdit(flight.FlightId)">
                 @Localizer[nameof(AppStrings.Edit)]
             </BitButton>
 
 
-
-            <BitButton Title="@Localizer[nameof(AppStrings.Delete)]"
+          @*   <BitButton Title="@Localizer[nameof(AppStrings.Delete)]"
                        Style="margin-left: 8px"
                        OnClick="() => OpenDeleteDialog(flight)">
                 @Localizer[nameof(AppStrings.Delete)]
+            </BitButton>                            /////////////////////////////////////////   it is for modal form *@ 
+
+                  <BitButton Title="@Localizer[nameof(AppStrings.Delete)]"
+                       Style="margin-top: 8px"
+                       OnClick="() => NavigateToDelete(flight.FlightId)">
+                @Localizer[nameof(AppStrings.Delete)]
             </BitButton>
+            
+
         </div>
     </RowTemplate>
 
@@ -145,5 +167,20 @@
         }
     }
 
+    private void NavigateToCreate()
+    {
+        Navigation.NavigateTo("/flights/new");
+    }
 
+
+    private void NavigateToEdit(Guid flightId)
+    {
+        Navigation.NavigateTo($"/flights/edit/{flightId}");
+    }
+
+
+    private void NavigateToDelete(Guid flightId)
+    {
+        Navigation.NavigateTo($"/flights/delete/{flightId}");
+    }
 }
