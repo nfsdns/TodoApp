@@ -1,5 +1,7 @@
-@* @page "/flights" *@
 @attribute [Route(PageUrls.Flights)]
+@attribute [Route("{culture?}" + PageUrls.Flights)]
+@attribute [Authorize(Policy = AuthPolicies.PRIVILEGED_ACCESS)]
+@attribute [Authorize(Policy = AppFeatures.Flight.ManageFlight)]
 
 @using TodoApp.Client.Web.Components.Pages.Flights.Components
 @using TodoApp.Client.Web.Services

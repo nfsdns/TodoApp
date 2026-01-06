@@ -1207,4 +1207,7 @@
   <data name="ConfirmDeleteFlight" xml:space="preserve">
     <value>آیا حذف این پرواز را تایید میکنید؟</value>
   </data>
+  <data name="Flights" xml:space="preserve">
+    <value>پروازها</value>
+  </data>
 </root>

@@ -29,6 +29,15 @@ public partial class MainLayout
                 Url = PageUrls.OfflineTodo,
             });
         }
+        if (await authorizationService.IsAuthorized(authUser!, AppFeatures.Flight.ManageFlight))
+        {
+            navPanelItems.Add(new()
+            {
+                Text = localizer[nameof(AppStrings.Flights)],
+                IconName = BitIconName.Airplane,
+                Url = PageUrls.Flights,
+            });
+        }
 
         navPanelItems.Add(new()
         {

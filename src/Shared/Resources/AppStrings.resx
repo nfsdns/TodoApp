@@ -1207,4 +1207,7 @@ After reaching {0}, extra sign-ins will have reduced functions.</value>
   <data name="ConfirmDeleteFlight" xml:space="preserve">
     <value>Do you confirm deleting this flight?</value>
   </data>
+  <data name="Flights" xml:space="preserve">
+    <value>Flights</value>
+  </data>
 </root>
