@@ -87,4 +87,9 @@ public partial class ClientAppMessages
     /// When a user completes external sign-in in a separate window, this message is published to notify the app.
     /// </summary>
     public const string EXTERNAL_SIGN_IN_CALLBACK = nameof(EXTERNAL_SIGN_IN_CALLBACK);
+
+    /// <summary>
+    /// Represents the event name for a deleted flight notification.
+    /// </summary>
+    public const string FLIGHTS_UPDATED = nameof(FLIGHTS_UPDATED);
 }

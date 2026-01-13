@@ -1,0 +1,35 @@
+@using TodoApp.Client.Web.Services
+@using TodoApp.Shared.Dtos.Flight
+
+@inherits AppPageBase
+
+
+<BitText Typography="BitTypography.H6">
+    @Localizer[nameof(AppStrings.Delete)]
+</BitText>
+
+
+<BitMessage>
+    @Localizer[nameof(AppStrings.ConfirmDeleteFlight)]
+</BitMessage>
+
+<BitStack Gap="0.25rem" Style="margin-top: 12px;">
+    <div><strong>@Localizer[nameof(AppStrings.FlightNumber)]:</strong> @Model.FlightNumber</div>
+    <div><strong>@Localizer[nameof(AppStrings.Origin)]:</strong> @Model.Origin</div>
+    <div><strong>@Localizer[nameof(AppStrings.Destination)]:</strong> @Model.Destination</div>
+</BitStack>
+
+<BitStack Horizontal Gap="0.5rem" Style="margin-top: 16px; justify-content: flex-end;">
+    <BitButton Title="@Localizer[nameof(AppStrings.Delete)]"
+               Color="BitColor.Error"
+               OnClick="Delete">
+        @Localizer[nameof(AppStrings.Delete)]
+    </BitButton>
+
+    <BitButton Title="@Localizer[nameof(AppStrings.Cancel)]"
+               Variant="BitVariant.Outline"
+               OnClick="Close">
+        @Localizer[nameof(AppStrings.Cancel)]
+    </BitButton>
+</BitStack>
+

@@ -1,0 +1,65 @@
+@using TodoApp.Client.Web.Components.Pages.Flights.Components
+@attribute [Route(PageUrls.Flights)]
+@attribute [Route("{culture?}" + PageUrls.Flights)]
+@attribute [Authorize(Policy = AuthPolicies.PRIVILEGED_ACCESS)]
+@attribute [Authorize(Policy = AppFeatures.Flight.ManageFlight)]
+@inherits AppPageBase
+
+<AppPageData Title="@Localizer[nameof(AppStrings.Fligths)]"
+             PageTitle="@Localizer[nameof(AppStrings.Fligths)]" />
+
+<!-- Top Add Button -->
+<BitButton Title="@Localizer[nameof(AppStrings.Add)]"
+           Style="margin-bottom: 12px"
+           ButtonStyle="BitButtonStyle.Primary"
+           IconName="@BitIconName.Add"
+           OnClick="OpenCreateModal">
+    @Localizer[nameof(AppStrings.Add)]
+</BitButton>
+
+<!-- Flight List -->
+<BitBasicList Items="flights"
+              Style="border: 1px #a19f9d solid; border-radius: 4px;">
+
+    <RowTemplate Context="flight">
+        <div style="padding: 12px; margin: 10px; background-color: #75737329; border-radius: 4px;">
+
+            <div><strong>@Localizer[nameof(AppStrings.FlightNumber)]:</strong> @flight.FlightNumber</div>
+            <div>@Localizer[nameof(AppStrings.Origin)]: @flight.Origin</div>
+            <div>@Localizer[nameof(AppStrings.Destination)]: @flight.Destination</div>
+            <div>@Localizer[nameof(AppStrings.Departure)]: @flight.DepartureTime</div>
+            <div>@Localizer[nameof(AppStrings.Arrival)]: @flight.ArrivalTime</div>
+
+            <!-- Per-row buttons -->
+            <BitStack Horizontal Gap="0.5rem" Style="margin-top: 8px;">
+
+                <!-- Edit button opens modal -->
+                <BitButton Title="@Localizer[nameof(AppStrings.Edit)]"
+                           ButtonStyle="BitButtonStyle.Standard"
+                           IconName="@BitIconName.Edit"
+                           OnClick="() => OpenEditModal(flight)">
+                    @Localizer[nameof(AppStrings.Edit)]
+                </BitButton>
+
+                <!-- Delete button opens modal -->
+                <BitButton Title="@Localizer[nameof(AppStrings.Delete)]"
+                           ButtonStyle="BitButtonStyle.Danger"
+                           IconName="@BitIconName.Delete"
+                           OnClick="() => OpenDeleteModal(flight)">
+                    @Localizer[nameof(AppStrings.Delete)]
+                </BitButton>
+
+            </BitStack>
+
+        </div>
+    </RowTemplate>
+
+</BitBasicList>
+
+<!-- Edit / Add Modal -->
+<EditorAddFlightModal @bind-IsOpen="isEditModalOpen"
+                 Model="selectedFlight" />
+
+<!-- Delete Confirmation Modal -->
+<DeleteFlightModal @bind-IsOpen="isDeleteModalOpen"
+                   Id="selectedFlight.Id" />

@@ -1,0 +1,48 @@
+@page "/flights/new"
+@page "/flights/edit/{FlightId:guid}"
+
+@inherits AppComponentBase
+
+<AppPageData Title="@PageTitle"
+             PageTitle="@PageTitle" />
+
+<BitText Typography="BitTypography.H6">
+    @PageTitle
+</BitText>
+
+
+<BitStack Gap="1rem" Class="stack">
+
+    <BitTextField Label="@Localizer[nameof(AppStrings.FlightNumber)]"
+                  @bind-Value="Model.FlightNumber" />
+
+    <BitTextField Label="@Localizer[nameof(AppStrings.Origin)]"
+                  @bind-Value="Model.Origin" />
+
+    <BitTextField Label="@Localizer[nameof(AppStrings.Destination)]"
+                  @bind-Value="Model.Destination" />
+
+    <BitDatePicker Label="@Localizer[nameof(AppStrings.Departure)]"
+                   @bind-Value="Model.DepartureTime" />
+
+    <BitDatePicker Label="@Localizer[nameof(AppStrings.Arrival)]"
+                   @bind-Value="Model.ArrivalTime" />
+
+</BitStack>
+
+
+<BitStack Horizontal Gap="0.5rem" Class="stack">
+
+    <BitButton Title="@Localizer[nameof(AppStrings.Save)]"
+               ButtonStyle="BitButtonStyle.Primary"
+               OnClick="SaveAsync">
+        @Localizer[nameof(AppStrings.Save)]
+    </BitButton>
+
+    <BitButton Title="@Localizer[nameof(AppStrings.Cancel)]"
+               Variant="BitVariant.Outline"
+               OnClick="Cancel">
+        @Localizer[nameof(AppStrings.Cancel)]
+    </BitButton>
+
+</BitStack>

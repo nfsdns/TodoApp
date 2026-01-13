@@ -37,11 +37,11 @@ public partial class FlightController : AppControllerBase, IFlightController
             totalCount);
     }
 
-    [HttpGet("{flightId:guid}")]
-    public async Task<FlightDto> Get(Guid flightId, CancellationToken cancellationToken)
+    [HttpGet("{id}")]
+    public async Task<FlightDto> Get(string id, CancellationToken cancellationToken)
     {
         var dto = await Get()
-            .FirstOrDefaultAsync(f => f.FlightId == flightId, cancellationToken)
+            .FirstOrDefaultAsync(f => f.Id == id, cancellationToken)
             ?? throw new ResourceNotFoundException(
                 Localizer[nameof(AppStrings.FlightCouldNotBeFound)]);
 
@@ -55,7 +55,7 @@ public partial class FlightController : AppControllerBase, IFlightController
     {
         var entityToAdd = dto.Map();
 
-        entityToAdd.FlightId = Guid.NewGuid();
+        entityToAdd.Id = Guid.NewGuid().ToString();
         entityToAdd.UpdatedAt = DateTimeOffset.UtcNow;
 
         await DbContext.Flights.AddAsync(entityToAdd, cancellationToken);
@@ -70,7 +70,7 @@ public partial class FlightController : AppControllerBase, IFlightController
         CancellationToken cancellationToken)
     {
         var entityToUpdate = await DbContext.Flights
-            .FirstOrDefaultAsync(f => f.FlightId == dto.FlightId, cancellationToken)
+            .FirstOrDefaultAsync(f => f.Id == dto.Id, cancellationToken)
             ?? throw new ResourceNotFoundException(
                 Localizer[nameof(AppStrings.FlightCouldNotBeFound)]);
 
@@ -82,10 +82,10 @@ public partial class FlightController : AppControllerBase, IFlightController
         return entityToUpdate.Map();
     }
 
-    [HttpDelete("{flightId:guid}")]
-    public async Task Delete(Guid flightId, CancellationToken cancellationToken)
+    [HttpDelete("{id}")]
+    public async Task Delete(string id, CancellationToken cancellationToken)
     {
-        DbContext.Flights.Remove(new() { FlightId = flightId });
+        DbContext.Flights.Remove(new() { Id = id });
 
         var affectedRows = await DbContext.SaveChangesAsync(cancellationToken);
 

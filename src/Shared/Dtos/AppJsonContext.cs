@@ -6,6 +6,7 @@ using TodoApp.Shared.Dtos.Identity;
 using TodoApp.Shared.Dtos.Statistics;
 using TodoApp.Shared.Dtos.Diagnostic;
 using CommunityToolkit.Datasync.Server.Abstractions.Json;
+using TodoApp.Shared.Dtos.Flight;
 
 namespace TodoApp.Shared.Dtos;
 
@@ -52,6 +53,7 @@ namespace TodoApp.Shared.Dtos;
 [JsonSerializable(typeof(StartChatRequest))]
 [JsonSerializable(typeof(List<SystemPromptDto>))]
 [JsonSerializable(typeof(BackgroundJobProgressDto))]
+[JsonSerializable(typeof(FlightDto))]
 public partial class AppJsonContext : JsonSerializerContext
 {
 }

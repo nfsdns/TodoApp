@@ -6,7 +6,7 @@ namespace TodoApp.Shared.Controllers.Flight;
 public interface IFlightController : IAppController
 {
     [HttpGet("{id}")]
-    Task<FlightDto> Get(Guid id, CancellationToken cancellationToken);
+    Task<FlightDto> Get(string id, CancellationToken cancellationToken);
 
     [HttpPost]
     Task<FlightDto> Create(FlightDto dto, CancellationToken cancellationToken);
@@ -15,7 +15,7 @@ public interface IFlightController : IAppController
     Task<FlightDto> Update(FlightDto dto, CancellationToken cancellationToken);
 
     [HttpDelete("{id}")]
-    Task Delete(Guid id, CancellationToken cancellationToken);
+    Task Delete(string id, CancellationToken cancellationToken);
 
     [HttpGet]
     Task<List<FlightDto>> Get(CancellationToken cancellationToken) => default!;

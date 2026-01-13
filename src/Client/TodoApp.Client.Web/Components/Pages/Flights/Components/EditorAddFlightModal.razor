@@ -1,0 +1,48 @@
+@inherits AppPageBase
+
+<BitModal @bind-IsOpen="IsOpen">
+    <BitStack Style="padding : 20px">
+
+        <BitText Typography="BitTypography.H6">
+            @ModalTitle
+        </BitText>
+
+        <BitStack Gap="1rem" >
+
+            <BitTextField Label="@Localizer[nameof(AppStrings.FlightNumber)]"
+                          @bind-Value="Model.FlightNumber" />
+
+            <BitTextField Label="@Localizer[nameof(AppStrings.Origin)]"
+                          @bind-Value="Model.Origin" />
+
+            <BitTextField Label="@Localizer[nameof(AppStrings.Destination)]"
+                          @bind-Value="Model.Destination" />
+
+            <BitDatePicker Responsive
+                           @bind-Value="Model.DepartureTime"
+                           Label="@Localizer[nameof(AppStrings.Departure)]" />
+
+            <BitDatePicker Responsive
+                           @bind-Value="Model.ArrivalTime"
+                           Label="@Localizer[nameof(AppStrings.Arrival)]" />
+
+        </BitStack>
+
+        <BitStack Horizontal Gap="0.5rem" HorizontalAlign="BitAlignment.End">
+
+            <BitButton Title="@Localizer[nameof(AppStrings.Save)]"
+                       Variant="BitVariant.Fill"
+                       OnClick="Save">
+                @Localizer[nameof(AppStrings.Save)]
+            </BitButton>
+
+            <BitButton Title="@Localizer[nameof(AppStrings.Cancel)]"
+                       Variant="BitVariant.Outline"
+                       OnClick="Close">
+                @Localizer[nameof(AppStrings.Cancel)]
+            </BitButton>
+
+        </BitStack>
+
+    </BitStack>
+</BitModal>

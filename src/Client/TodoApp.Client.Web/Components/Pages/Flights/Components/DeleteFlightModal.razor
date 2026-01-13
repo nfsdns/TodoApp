@@ -1,0 +1,39 @@
+@inherits AppPageBase
+
+<BitModal @bind-IsOpen="IsOpen" >
+
+    <BitStack 
+         Style="padding : 20px"> 
+        <BitText Typography="BitTypography.H6">
+            DeleteFlightTitle
+        </BitText>
+
+        <br />
+
+        <BitText>
+            Are you sure you want to delete this flight?
+        </BitText>
+
+        <br />
+
+        <BitStack Horizontal
+                  Gap="0.5rem"
+                  HorizontalAlign="BitAlignment.End">
+
+            <BitButton Title="@Localizer[nameof(AppStrings.Yes)]"
+                       Color="BitColor.Error"
+                       OnClick="DeleteFlight">
+                @Localizer[nameof(AppStrings.Yes)]
+            </BitButton>
+
+            <BitButton Title="@Localizer[nameof(AppStrings.No)]"
+                       Variant="BitVariant.Outline"
+                       OnClick="Close">
+                @Localizer[nameof(AppStrings.No)]
+            </BitButton>
+
+        </BitStack>
+
+    </BitStack>
+
+</BitModal>
